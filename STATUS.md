@@ -1942,3 +1942,31 @@
 - Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
   live site/CMS access, and the Instagram/GSC-for-ddtrips.in connector additions. No action
   needed from the routine until one of those lands, or until the 2026-12-07 re-flag threshold.
+
+## 2026-12-02
+- Repo hygiene: session started with local `HEAD` detached at `0f3c072` (the Day 69 /
+  2026-12-01 status commit) while the local `main` branch ref was stale at `6f65578` (Day 68) —
+  same recurring stale-branch pattern as prior runs. Fetched `origin/main` (confirmed it matched
+  the detached `HEAD`, nothing lost), force-updated the local `main` ref to it, and checked it
+  out — no force-push needed, working tree was already clean.
+- `business-info.md` still not present at the repo root. Every Phase 1-3 task in TASKS.md is
+  still `[~]` (drafted) — none are `[ ]` — so per the standing instructions there is no new
+  Phase 1-3 work to invent today (Day 60 remains the latest drafted item).
+- Queried Windsor (`get_connectors`, including not-yet-connected): `google_my_business` location
+  `locations/17253298120475111002` = "Deep Dive Trips" and `facebook_organic` account
+  `1068114356395128` = "Deep Dive Trips" both still connected as configured, unchanged. GA4
+  still only `483295912` (elegantphotostudio.in), `483328320` (YTWC.in), `540396303`
+  (ddtrips.in) — unchanged. Instagram for Deep Dive Trips and Google Search Console for
+  ddtrips.in are still **not** connected (Instagram only lists Elegant Photo Studio /
+  ShutterDeck; Search Console only lists `sc-domain:elegantphotostudio.in`) — both still sit
+  under "Blocked on you" in TASKS.md, unchanged. Did not attempt a `get_data` read today (plan
+  account-cap pause last confirmed 2026-11-30; no in-scope task needed fresh data anyway).
+- No GMB post published today: nothing in scope required a new one, and `business-info.md`
+  still doesn't exist to build a placeholder-free post from.
+- Now the 10th week of the stall (since 2026-09-23, right after Day 14). Nothing material has
+  changed since the last re-flag to the human on 2026-11-16, and the 2026-12-07 re-flag
+  threshold set on 2026-11-25 hasn't been reached yet, so per the "silence when nothing
+  changed" rule, not sending a notification today.
+- Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
+  live site/CMS access, and the Instagram/GSC-for-ddtrips.in connector additions. No action
+  needed from the routine until one of those lands, or until the 2026-12-07 re-flag threshold.
