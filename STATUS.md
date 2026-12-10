@@ -2160,3 +2160,29 @@
 - Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
   live site/CMS access, and the Instagram/GSC-for-ddtrips.in connector additions. Next
   unconditional re-flag threshold remains 2026-12-21.
+
+## 2026-12-10
+- Repo hygiene: local `main` had been left in a detached `HEAD` at `657383e` (Day 77 commit) —
+  checked out `main` proper and fast-forwarded to `origin/main` (`657383e`); working tree clean,
+  no stray branches.
+- `business-info.md` still not present at the repo root. Every Phase 1-3 task in TASKS.md is
+  still `[~]` (drafted) — none are `[ ]` — so per the standing instructions there is no new
+  Phase 1-3 work to invent today (Day 60 remains the latest drafted item).
+- Queried Windsor (`get_connectors`, including not-yet-connected): `google_my_business` location
+  `locations/17253298120475111002` = "Deep Dive Trips" and `facebook_organic` account
+  `1068114356395128` = "Deep Dive Trips" both still connected as configured, unchanged. GA4
+  still only `483295912` (elegantphotostudio.in), `483328320` (YTWC.in), `540396303`
+  (ddtrips.in) — unchanged. Instagram for Deep Dive Trips (still only Elegant Photo Studio /
+  ShutterDeck connected) and Google Search Console for ddtrips.in (still only
+  `sc-domain:elegantphotostudio.in` connected) remain **not** connected — both still sit under
+  "Blocked on you" in TASKS.md, unchanged. Did not attempt a fresh `get_data` read today (plan
+  account-cap pause last confirmed 2026-12-03; no in-scope task needed fresh data anyway).
+- No GMB post published today: nothing in scope required a new one, and `business-info.md`
+  still doesn't exist to build a placeholder-free post from.
+- Now the 15th consecutive week of the stall (since 2026-09-23, right after Day 14). Nothing
+  material has changed since the 2026-12-07 re-flag (Day 75), and the next unconditional
+  re-flag threshold is 2026-12-21 (not yet reached), so per the "silence when nothing changed"
+  rule, not sending a notification today.
+- Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
+  live site/CMS access, and the Instagram/GSC-for-ddtrips.in connector additions. Next
+  unconditional re-flag threshold remains 2026-12-21.
