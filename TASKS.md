@@ -10,6 +10,20 @@ wait for a human yes — the routine will never touch those live.
 Status legend: `[ ]` not started · `[~]` drafted, waiting on your approval or an input from you · `[x]` done · `[x]` (published) = actually live
 
 ## Blocked on you (can't route around these)
+- [ ] **NEW 2026-12-11 — urgent:** the real Google My Business connection for Deep Dive Trips
+      (`locations/17253298120475111002`) has disappeared from Windsor entirely (it no longer
+      shows up as connected *or* as needs-reconnect — it's just gone), and the Facebook Page
+      connection for Deep Dive Trips (`1068114356395128`) now shows `status: needs_reconnect,
+      reason: password_changed`, along with Elegant Photo Studio, Shutter Deck and YTWC's Face
+      book pages and both connected Instagram accounts (all `password_changed`). GMB was this
+      routine's *only* auto-publish path, so no GMB post can be published until it's reconnected.
+      To fix: re-authorize at https://onboard.windsor.ai/connect?connector=google_my_business&next=/google_my_business/authorize&user=MjE0Nzk0NTI4OA.YjdLA9I1h_dudYFPJ1IpCYXvfvs
+      and https://onboard.windsor.ai/connect?connector=facebook_organic&next=/facebook_organic/authorize&user=MjE0Nzk0NTI4OA.YjdLA9I1h_dudYFPJ1IpCYXvfvs
+      — but see the next item first, since the Free plan's 1-account cap is now fully occupied
+      by GA4/YTWC.in and will block re-adding GMB until that cap is fixed.
+- [ ] **NEW 2026-12-11:** GA4 also lost 2 of its 3 previously-connected properties —
+      `elegantphotostudio.in` (483295912) and `ddtrips.in` itself (540396303) are no longer
+      listed at all (not even as needs-reconnect); only `YTWC.in` (483328320) remains connected.
 - [ ] Windsor.ai Free plan is capped at 1 connected account but has 14 — GA4/GMB/FB reads for
       ddtrips.in are returning zeroed placeholder data until you disconnect unused accounts or
       upgrade: https://onboard.windsor.ai/app/pricing

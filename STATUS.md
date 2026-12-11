@@ -2186,3 +2186,42 @@
 - Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
   live site/CMS access, and the Instagram/GSC-for-ddtrips.in connector additions. Next
   unconditional re-flag threshold remains 2026-12-21.
+
+## 2026-12-11
+- Repo hygiene: local session started with `HEAD` detached at `8602a83` (Day 78 commit) and
+  local `main` stale at `f29b449`; `git fetch origin main` showed `origin/main` was actually
+  already at `8602a83` (local remote-tracking ref was just stale). Checked out `main` and
+  fast-forwarded to `origin/main` — clean, no stray branches.
+- `business-info.md` still not present at the repo root. Every Phase 1-3 task in TASKS.md is
+  still `[~]` (drafted) — none are `[ ]` — so per the standing instructions there is no new
+  Phase 1-3 work to invent today (Day 60 remains the latest drafted item).
+- **Significant change found via `get_connectors` / `show_connected_accounts` / `get_connector_connect_info` — flagging to the human now (see TASKS.md "Blocked on you"):**
+  - `google_my_business`: the Deep Dive Trips location (`locations/17253298120475111002`) has
+    gone from "connected" to **not listed at all** — it doesn't even show as needs-reconnect,
+    it's simply absent from both `get_connectors` and `show_connected_accounts`. This was the
+    routine's only auto-publish path (the standing GMB `create_local_post` rule); nothing can be
+    published until it's reconnected.
+  - `facebook_organic`: all 4 previously-connected pages, including Deep Dive Trips
+    (`1068114356395128`), now show `status: needs_reconnect, reason: password_changed`
+    (Elegant Photo Studio, Shutter Deck, and YTWC's pages too — so this looks like a Windsor-side
+    session invalidation rather than something specific to the Deep Dive Trips account).
+  - `instagram_public`: both connected accounts (elegantphotostudio, shutterdeck.in) also show
+    `needs_reconnect / password_changed` — same pattern.
+  - `googleanalytics4`: down to 1 active account (`483328320` / YTWC.in). The `ddtrips.in`
+    property (`540396303`) and `elegantphotostudio.in` (`483295912`) that were connected through
+    at least 2026-12-10 are gone entirely, not just needs-reconnect.
+  - `get_connector_connect_info` for `google_my_business` confirms the Free plan's 1-account cap
+    is now fully consumed by `googleanalytics4` (1/1) — so even after the human re-authorizes
+    GMB, Windsor's plan cap will likely block it from actually attaching until the longstanding
+    plan-limit/account-cap blocker is also resolved.
+  - Did not attempt a `get_data` read given the above — nothing to read from a disconnected GMB
+    account, and no in-scope task needed it anyway.
+- No GMB post published today (no connected GMB account to publish through, and
+  `business-info.md` still doesn't exist regardless).
+- Sending a push notification now given this is a new, actionable regression (not just the
+  long-running stall) — the human needs to re-authorize Google My Business and Facebook Organic
+  in Windsor, and the account-cap issue now blocks GMB specifically, not just "zeroed data."
+- Next run: same ongoing blockers (`business-info.md`, Windsor account cap, live site/CMS
+  access, Instagram/GSC-for-ddtrips.in connections) **plus** today's new GMB/Facebook/GA4
+  disconnect — re-check connector status again tomorrow regardless of the 2026-12-21
+  unconditional re-flag threshold, since this is a live break, not just an unchanged stall.
