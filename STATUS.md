@@ -2381,3 +2381,35 @@
 - Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
   live site/CMS access, the Instagram/GSC-for-ddtrips.in connector additions, and resolution of
   the 2026-12-11 GMB/Facebook/Instagram/GA4 disconnect.
+
+## 2026-12-17
+- Repo hygiene: session started detached at `515739f` (Day 84 commit) while local `main` was
+  stale at `720b12c`; checked out `main` and fast-forwarded to `origin/main` (`515739f`) — clean
+  working tree, no stray branches.
+- `business-info.md` still not present at the repo root. Every Phase 1-3 task in TASKS.md is
+  still `[~]` (drafted) — none are `[ ]` — so per the standing instructions there is no new
+  Phase 1-3 work to invent today.
+- Re-checked Windsor (`get_connectors`, including not-yet-connected): the 2026-12-11 regression
+  is **unchanged**, now day 7.
+  - `google_my_business` still does not appear at all in the connector list (not connected, not
+    needs-reconnect) — the routine's only auto-publish path is still down.
+  - `facebook_organic` still lists Deep Dive Trips (`1068114356395128`), Shutter Deck, Elegant
+    Photo Studio, and YTWC all under `inactive_accounts` / `password_changed`.
+  - `instagram_public` still lists both accounts (elegantphotostudio, shutterdeck.in) under
+    `inactive_accounts` / `password_changed`.
+  - `googleanalytics4` still shows only the single `YTWC.in` (`483328320`) account; `ddtrips.in`
+    and `elegantphotostudio.in` remain gone.
+  - Nothing has moved since the 2026-12-11 notification or the 2026-12-12 through 16 re-checks,
+    so per "silence when nothing changed," not re-notifying today.
+- No GMB post published today: no connected GMB account to publish through, and
+  `business-info.md` still doesn't exist regardless (and Day 1/Day 5's draft posts still carry
+  bracketed placeholders like `[Name]`/`[Trip/Location]`, so they wouldn't qualify for
+  auto-publish even if GMB were reconnected).
+- Now the 21st consecutive week of the `business-info.md` stall (since 2026-09-23), layered on
+  top of day 7 of the GMB/Facebook/Instagram/GA4 Windsor disconnect. Next unconditional
+  re-flag threshold for the stall itself remains 2026-12-21; the connector regression will keep
+  being re-checked every run (and re-flagged immediately if it changes, fixes, or worsens)
+  regardless of that date.
+- Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
+  live site/CMS access, the Instagram/GSC-for-ddtrips.in connector additions, and resolution of
+  the 2026-12-11 GMB/Facebook/Instagram/GA4 disconnect.
