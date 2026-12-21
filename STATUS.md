@@ -2510,3 +2510,38 @@
 - Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
   live site/CMS access, the Instagram/GSC-for-ddtrips.in connector additions, and resolution of
   the 2026-12-11 GMB/Facebook/Instagram/GA4 disconnect.
+
+## 2026-12-21
+- Repo hygiene: working tree was clean on `main` at the start of the run; no stray state to
+  resolve.
+- `business-info.md` still not present at the repo root. Every Phase 1-3 task in TASKS.md is
+  still `[~]` (drafted) — none are `[ ]` — so per the standing instructions there is no new
+  Phase 1-3 work to invent today.
+- Re-checked Windsor (`get_connectors`, including not-yet-connected): the 2026-12-11 regression
+  is **unchanged**, now day 11.
+  - `google_my_business` still does not appear at all in the connector list (not connected, not
+    needs-reconnect) — the routine's only auto-publish path is still down.
+  - `facebook_organic` still lists Deep Dive Trips (`1068114356395128`), Shutter Deck, Elegant
+    Photo Studio, and YTWC all under `inactive_accounts` / `password_changed`.
+  - `instagram_public` still lists both accounts (elegantphotostudio, shutterdeck.in) under
+    `inactive_accounts` / `password_changed`; no Deep Dive Trips Instagram account connected.
+  - `googleanalytics4` still shows only the single `YTWC.in` (`483328320`) account; `ddtrips.in`
+    and `elegantphotostudio.in` remain gone.
+  - `searchconsole` still shows no connected account at all for ddtrips.in.
+- No GMB post published today: no connected GMB account to publish through, and
+  `business-info.md` still doesn't exist regardless (and Day 1/Day 5's draft posts still carry
+  bracketed placeholders like `[Name]`/`[Trip/Location]`, so they wouldn't qualify for
+  auto-publish even if GMB were reconnected).
+- This is the unconditional re-flag threshold set in yesterday's entry (2026-12-21), so
+  notifying the human today regardless of whether anything changed. Summary of the stall for
+  that notification: this is the 25th consecutive daily run (since 2026-09-23, right after Day
+  14) with zero new Phase 1-3 work possible, now compounded by 11 straight days (since
+  2026-12-11) where the only auto-publish path (GMB) and the organic social reads (Facebook,
+  Instagram) and most analytics (GA4, Search Console) are also down in Windsor. Nothing has
+  shipped live since this stall began; all 14 Phase 1-3 deliverables sit in `[~]` draft state
+  waiting on `business-info.md` and the Windsor reconnects/plan-cap fix.
+- Next unconditional re-flag threshold: 2027-01-04 (two weeks), unless the connector state
+  changes sooner, in which case it's re-flagged immediately regardless of that date.
+- Next run: same — waiting on `business-info.md` (biggest unlock), the Windsor account-cap fix,
+  live site/CMS access, the Instagram/GSC-for-ddtrips.in connector additions, and resolution of
+  the 2026-12-11 GMB/Facebook/Instagram/GA4 disconnect.
